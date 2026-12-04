@@ -1,0 +1,13 @@
+# macOS metadata
+.DS_Store
+
+# Temporary files
+~*
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+# Node / Vite
+node_modules/
+dist/
+coverage/
